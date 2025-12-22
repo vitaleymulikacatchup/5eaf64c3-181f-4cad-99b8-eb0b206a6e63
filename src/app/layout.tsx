@@ -11,7 +11,7 @@ const poppins = Poppins({
 });
 
 export const metadata: Metadata = {
-  title: "UA War - Learn & Support Relief",
+  title: "Ukraine war - Learn & Support Relief",
   description: "Comprehensive information about the humanitarian crisis in Ukraine. Learn about the situation, find verified resources, and discover ways to help those affected.",
   keywords: "Ukraine crisis, humanitarian aid, war information, relief organizations, how to help",
   metadataBase: new URL("https://ukraine-info.org"),
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     canonical: "https://ukraine-info.org"
   },
   openGraph: {
-    title: "UA War Information Hub",
+    title: "Ukraine war Information Hub",
     description: "Get informed about the situation in Ukraine and ways to support humanitarian relief efforts",
     siteName: "Ukraine Info",
     type: "website",
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "UA War - Learn & Support",
+    title: "Ukraine war - Learn & Support",
     description: "Comprehensive resource for understanding the humanitarian crisis and supporting relief efforts",
     images: ["https://webuild-dev.s3.eu-north-1.amazonaws.com/gallery/uploaded-1766152805764-tos1k7s0.jpg"]
   },
