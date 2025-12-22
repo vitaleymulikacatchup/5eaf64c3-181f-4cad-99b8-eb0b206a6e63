@@ -43,7 +43,7 @@ export default function LandingPage() {
 
       <div id="hero" data-section="hero">
         <HeroBillboardRotatedCarousel
-          title="War in Ukraine"
+          title="Ukraine War"
           description="Get informed about the ongoing humanitarian crisis, its impact on millions of people, and how you can contribute to relief efforts and aid"
           tag="Global Crisis"
           buttons={[
